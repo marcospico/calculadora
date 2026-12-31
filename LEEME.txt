@@ -1,0 +1,16 @@
+CALCULADORA — INSTALACIÓN COMO APP (PWA)
+
+IMPORTANTE: una PWA debe servirse desde una dirección HTTPS. No se puede instalar como app desde content://downloads.
+
+PASOS CON GITHUB PAGES:
+1. Entra en https://github.com y crea un repositorio nuevo, por ejemplo calculadora-magica. Déjalo público.
+2. Descomprime este ZIP.
+3. Sube TODOS los archivos de esta carpeta a la raíz del repositorio: index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
+4. En GitHub, abre Settings > Pages.
+5. En "Build and deployment", selecciona "Deploy from a branch", rama "main" y carpeta "/ (root)". Guarda.
+6. Espera a que GitHub Pages publique la web. La dirección será https://TU-USUARIO.github.io/calculadora-magica/
+7. Abre esa dirección en Chrome en el Pixel 8a.
+8. Pulsa ⋮ > Instalar aplicación (o Añadir a pantalla de inicio > Instalar).
+9. Abre Calculadora desde el icono de la pantalla de inicio.
+
+La aplicación se abrirá en modo standalone, sin la barra de direcciones, y guardará los archivos para poder abrirla sin conexión después de la primera carga.
